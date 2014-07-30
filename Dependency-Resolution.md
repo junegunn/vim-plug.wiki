@@ -1,3 +1,7 @@
+### *Experimental support for dependency resolution has been deprecated and removed since vim-plug 0.5.0*
+
+***
+
 If a Vim plugin specifies its dependent plugins in `Plugfile` in its root
 directory, vim-plug will automatically source it recursively during the
 installation.
