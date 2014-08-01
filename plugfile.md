@@ -1,3 +1,5 @@
+## Dependency Resolution
+
 ### *Experimental support for dependency resolution has been deprecated and removed since vim-plug 0.5.0*
 
 ***
