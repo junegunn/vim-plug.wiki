@@ -1,5 +1,12 @@
 ## FAQ/Troubleshooting
 
+### Migrating from other plugin managers
+
+vim-plug does not require any extra statement other than `plug#begin()` and
+`plug#end()`. You can remove `filetype off`, `filetype plugin indent on` and
+`syntax on` from your .vimrc as they are automatically handled by
+`plug#end()`.
+
 ### Plugins are not installed/updated in parallel
 
 Your Vim does not support Ruby interface. `:echo has('ruby')` should print 1.
@@ -54,10 +61,3 @@ it as "unstable" or "in development", and always use its latest revision.
 
 If you really must choose a certain untagged revision, consider forking the
 repository.
-
-### Migrating from other plugin managers
-
-vim-plug does not require any extra statement other than `plug#begin()` and
-`plug#end()`. You can remove `filetype off`, `filetype plugin indent on` and
-`syntax on` from your .vimrc as they are automatically handled by
-`plug#end()`.
