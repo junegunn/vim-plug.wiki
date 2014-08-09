@@ -61,3 +61,9 @@ it as "unstable" or "in development", and always use its latest revision.
 
 If you really must choose a certain untagged revision, consider forking the
 repository.
+
+### Does vim-plug generate help tags for my plugins' docs?
+
+Yes, it automatically generates help tags for all of your plugins when you run PlugInstall or PlugUpdate.
+
+~~TBD: plug#helptags~~
