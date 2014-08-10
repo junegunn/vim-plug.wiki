@@ -66,9 +66,9 @@ repository.
 
 Yes, it automatically generates help tags for all of your plugins whenever you run `PlugInstall` or `PlugUpdate`. But you can regenerate help tags only with `plug#helptags()` function.
 
-### Loading plugin manually
+### Loading plugins manually
 
-With `on` and `for` options, vim-plug allows you to defer loading of a plugin until certain condition is met. But if you want to load a plugin on a custom event that is not supported by vim-plug, you can set `on` or `for` option to an empty array, and use `plug#load(names...)` function later to load the plugin manually. The following example will load ultisnips first time you enter insert mode.
+With `on` and `for` options, vim-plug allows you to defer loading of plugins. But if you want a plugin to be loaded on an event that is not supported by vim-plug, you can set `on` or `for` option to an empty list, and use `plug#load(names...)` function later to load the plugin manually. The following example will load [ultisnips](https://github.com/SirVer/ultisnips) first time you enter insert mode.
 
 ```vim
 " Load on nothing
