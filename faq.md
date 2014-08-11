@@ -75,9 +75,9 @@ With `on` and `for` options, vim-plug allows you to defer loading of plugins. Bu
 Plug 'SirVer/ultisnips', { 'on': [] }
 Plug 'Valloric/YouCompleteMe', { 'on': [] }
 
-augroup load_ycm
+augroup load_us_ycm
   autocmd!
   autocmd InsertEnter * call plug#load('ultisnips', 'YouCompleteMe')
-                     \| call youcompleteme#Enable() | autocmd! load_ycm
+                     \| call youcompleteme#Enable() | autocmd! load_us_ycm
 augroup END
 ```
