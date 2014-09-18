@@ -35,9 +35,7 @@ You can build the recent version of Vim from source.
 
 Check out the relevant section from of my article, [Installing Vim with Ruby support](http://junegunn.kr/2013/09/installing-vim-with-ruby-support/). It's a little outdated, but you'll get the idea.
 
-However, parallel installer is not stable on Windows and I don't recommend using it.
-
-You might want to add the following code snippet to your .vimrc:
+However, parallel installer is not stable on Windows and I don't recommend using it. You might want to add the following code snippet to your .vimrc:
 
 ```vim
 if has('win32') || has('win64')
