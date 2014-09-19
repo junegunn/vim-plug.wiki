@@ -81,3 +81,14 @@ augroup load_us_ycm
                      \| call youcompleteme#Enable() | autocmd! load_us_ycm
 augroup END
 ```
+
+### Automatic installation
+
+Place the following code in your .vimrc before `plug#begin()` call
+
+```vim
+if empty(glob('~/.vim/autoload/plug.vim'))
+  !curl --insecure -fLo ~/.vim/autoload/plug.vim
+        \ https://raw.github.com/junegunn/vim-plug/master/plug.vim
+endif
+```
