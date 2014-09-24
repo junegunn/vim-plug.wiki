@@ -14,6 +14,18 @@ Your Vim does not support Ruby interface. `:echo has('ruby')` should print 1.
 In order to setup Vim with Ruby support, you may refer to [this
 page](https://github.com/junegunn/vim-plug/wiki/ruby).
 
+### Automatic installation
+
+Place the following code in your .vimrc before `plug#begin()` call
+
+```vim
+if empty(glob('~/.vim/autoload/plug.vim'))
+  !mkdir -p ~/.vim/autoload
+  !curl -fLo ~/.vim/autoload/plug.vim
+    \ https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+endif
+```
+
 ### *Vim: Caught deadly signal SEGV*
 
 If your Vim crashes with the above message, first check if its Ruby interface is
@@ -80,16 +92,4 @@ augroup load_us_ycm
   autocmd InsertEnter * call plug#load('ultisnips', 'YouCompleteMe')
                      \| call youcompleteme#Enable() | autocmd! load_us_ycm
 augroup END
-```
-
-### Automatic installation
-
-Place the following code in your .vimrc before `plug#begin()` call
-
-```vim
-if empty(glob('~/.vim/autoload/plug.vim'))
-  !mkdir -p ~/.vim/autoload
-  !curl -fLo ~/.vim/autoload/plug.vim
-    \ https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
-endif
 ```
