@@ -9,7 +9,7 @@
 | `plug#helptags()` | Regenerate help tags for all plugins |
 | `plug#load(names...)` | Load the plugins immediately |
 
-### Global variables
+### Global variables (read-only)
 
 | Variable | Type | Description |
 | -------- | ---- | ----------- |
