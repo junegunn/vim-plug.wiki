@@ -127,4 +127,4 @@ Plug 'tpope/vim-surround'
 Plug 'tpope/vim-repeat'
 ```
 
-See #133, #109, #56 for more details.
+See [#133](https://github.com/junegunn/vim-plug/issues/133), [#109](https://github.com/junegunn/vim-plug/issues/109), [#56](https://github.com/junegunn/vim-plug/issues/56) for more details.
