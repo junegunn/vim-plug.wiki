@@ -105,3 +105,26 @@ augroup load_us_ycm
                      \| call youcompleteme#Enable() | autocmd! load_us_ycm
 augroup END
 ```
+
+### What's the deal with `git::@` in the URL?
+
+When vim-plug clones a repository, it injects `git::@` into the URL (e.g. `https://git::@github.com/junegunn/seoul256.vim.git`) which can be an issue when you want to push some changes back to the remote. So why?
+
+It's a little hack to avoid username/password prompt from git when the repository doesn't exist. Such thing can happen when there's a typo in the argument, or when the repository is removed from GitHub. It looks kind of silly, but doing so is the only way I know that works on various versions of git. If you're aware of a better way to handle this, please let me know.
+
+There are two ways to override the default url pattern:
+
+1. Using full git url: `Plug 'https://github.com/junegunn/seoul256.vim.git'`
+2. Or define `g:plug_url_format` for the plugins that you need to work on.
+
+```vim
+let g:plug_url_format = 'git@github.com:%s.git'
+Plug 'junegunn/vim-easy-align'
+Plug 'junegunn/seoul256.vim'
+
+unlet g:plug_url_format
+Plug 'tpope/vim-surround'
+Plug 'tpope/vim-repeat'
+```
+
+See #133, #109, #56 for more details.
