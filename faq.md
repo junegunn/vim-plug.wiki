@@ -1,5 +1,15 @@
 ## FAQ/Troubleshooting
 
+### Requirements
+
+#### Vim
+
+vim-plug is known to work with Vim 7.0 or above. But it is strongly recommended that you use 7.3 or above.
+
+#### Git
+
+Most of the features should work with Git 1.7 or above. However, installing plugins with tags is [known to fail](https://github.com/junegunn/vim-plug/issues/174) if Git is older than 1.7.10. Please use Git 1.8 or above.
+
 ### Migrating from other plugin managers
 
 vim-plug does not require any extra statement other than `plug#begin()` and
