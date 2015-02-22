@@ -4,7 +4,7 @@
 
 POSIX OS, so Linux, BSD or OSX. No plans for Windows support.
 
-Python 2 version >= 2.7 is required, check with: ``` python --version ```
+Python 2 version >= 2.7, check with: ``` python --version ```
 
 Vim/GVim with +python support. To check on command line
 ``` vim --version | grep +python ```
