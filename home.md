@@ -4,5 +4,6 @@
 A minimalist Vim plugin manager.
 
 - [Installing Vim with Ruby support](https://github.com/junegunn/vim-plug/wiki/ruby)
+- [Installing Vim with Python support](https://github.com/junegunn/vim-plug/wiki/python)
 - [FAQ/Troubleshooting](https://github.com/junegunn/vim-plug/wiki/faq)
 - [API: functions and variables](https://github.com/junegunn/vim-plug/wiki/api)
