@@ -53,4 +53,4 @@ cd -
 \rm -rf vim
 ```
 
-Scripted tested on vagrant Ubuntu Lucid with python 2.6 in system.
+Script tested on vagrant Ubuntu Lucid with python 2.6 in system. Correctly built latest vim with Python 2.7 support.
