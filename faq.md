@@ -12,10 +12,12 @@ Most of the features should work with Git 1.7 or above. However, installing plug
 
 ### Migrating from other plugin managers
 
+![vundle2plug](https://cloud.githubusercontent.com/assets/700826/7615375/520eafaa-f9d8-11e4-9d38-ff28f6c3cee5.png)
+
 vim-plug does not require any extra statement other than `plug#begin()` and
 `plug#end()`. You can remove `filetype off`, `filetype plugin indent on` and
 `syntax on` from your .vimrc as they are automatically handled by
-`plug#end()`.
+`plug#begin()` and `plug#end()`.
 
 Since all the other major plugin managers store plugins in "bundle" directory,
 you might want to pass it to `plug#begin()` if you do not wish to reinstall plugins.
