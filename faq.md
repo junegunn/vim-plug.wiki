@@ -157,3 +157,16 @@ Unlike [NeoBundle](https://github.com/Shougo/neobundle.vim), vim-plug does not n
 Plug 'https://gist.github.com/952560a43601cd9898f1.git',
     \ { 'dir': g:plug_home.'/xxx/plugin', 'rtp': '..' }
 ```
+
+### Windows System Error E484
+There are two possible causes we've encountered.
+
+1. Bad escaping. On Windows, if you use '<', '>' or '|' in the file path, vim-plug is known to fail. Any other chars should be fine.
+
+1. System changes due to AutoRun commands executed on cmd.exe startup. See [docs](https://technet.microsoft.com/en-us/library/cc779439%28v=ws.10%29.aspx).
+
+To see if your system suffers this second problem, run these reg queries. If either one returns a path to a bat file, you should carefully read it. You may have to edit/disable it to get vim-plug working.
+```batch
+REG QUERY "HKCU\Software\Microsoft\Command Processor" /v AutoRun
+REG QUERY "HKLM\Software\Microsoft\Command Processor" /v AutoRun
+```
