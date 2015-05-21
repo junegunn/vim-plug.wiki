@@ -12,7 +12,7 @@ Most of the features should work with Git 1.7 or above. However, installing plug
 
 ### Migrating from other plugin managers
 
-![vundle2plug](https://cloud.githubusercontent.com/assets/700826/7615375/520eafaa-f9d8-11e4-9d38-ff28f6c3cee5.png)
+![vundle2plug](https://cloud.githubusercontent.com/assets/700826/7741771/210d42e4-ffbf-11e4-93ab-be29893fe8bd.png)
 
 vim-plug does not require any extra statement other than `plug#begin()` and
 `plug#end()`. You can remove `filetype off`, `filetype plugin indent on` and
