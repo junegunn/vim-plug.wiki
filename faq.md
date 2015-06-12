@@ -43,7 +43,7 @@ page](https://github.com/junegunn/vim-plug/wiki/ruby).
 
 ### Shouldn't vim-plug update itself on `PlugUpdate` like Vundle?
 
-There is a separate `:PlugUpgrade` command and there are valid reasons behind the decision.
+There is a separate `PlugUpgrade` command and there are valid reasons behind the decision.
 A detailed discussion can be found [here](https://github.com/junegunn/vim-plug/pull/240).
 
 If you really want to use `PlugUpdate` instead of `PlugUpgrade` you can set up vim-plug like follows:
@@ -66,7 +66,7 @@ call plug#end()
 delc PlugUpgrade
 ```
 
-Unlike `:PlugUpgrade`, you'll have to restart Vim after vim-plug is updated.
+Unlike `PlugUpgrade`, you'll have to restart Vim after vim-plug is updated.
 
 ### Automatic installation
 
