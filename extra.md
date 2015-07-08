@@ -8,7 +8,7 @@ if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
 endif
 ```
 
-## `PlugDiff`
+## Extending `PlugDiff`
 
 ### `gx` to open GitHub commit URL on browser (OS X)
 
