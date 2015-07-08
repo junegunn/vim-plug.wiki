@@ -1,3 +1,13 @@
+## Using `g:plugs`
+
+### Automatically install missing plugins on startup
+
+```vim
+if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
+  autocmd VimEnter * PlugInstall | q
+endif
+```
+
 ## `PlugDiff`
 
 ### `gx` to open GitHub commit URL on browser (OS X)
