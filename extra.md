@@ -7,7 +7,7 @@ autocmd VimEnter *
   \| endif
 ```
 
-### `gx` to open GitHub URLs on browser (OS X)
+### `gx` to open GitHub URLs on browser
 
 Press `gx` to open the GitHub URL for a plugin or a commit with the default browser.
 
