@@ -3,9 +3,10 @@
 ### Automatically install missing plugins on startup
 
 ```vim
-if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
-  autocmd VimEnter * PlugInstall | q
-endif
+autocmd VimEnter *
+  \| if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
+  \|   PlugInstall | q
+  \| endif
 ```
 
 ## Extending `PlugDiff`
