@@ -1,5 +1,3 @@
-## Using `g:plugs`
-
 ### Automatically install missing plugins on startup
 
 ```vim
@@ -9,35 +7,33 @@ autocmd VimEnter *
   \| endif
 ```
 
-## Extending `PlugDiff`
+### `gx` to open GitHub URLs on browser (OS X)
 
-### `gx` to open GitHub commit URL on browser (OS X)
-
-Press `gx` to open GitHub URL for the commit with the default browser. You'll need to change `open` command to `xdg-open` or the likes on Linux.
+Press `gx` to open the GitHub URL for a plugin or a commit with the default browser.
 
 ```vim
 function! s:plug_gx()
-  let sha = matchstr(getline('.'), '^  \zs[0-9a-f]\{7}\ze ')
-  if empty(sha)
-    return
-  endif
-  let name = getline(search('^- .*:$', 'bn'))[2:-2]
-  let uri = get(g:plugs[name], 'uri', '')
+  let line = getline('.')
+  let sha  = matchstr(line, '^  \zs[0-9a-f]\{7}\ze ')
+  let name = empty(sha) ? matchstr(line, '^[-x+] \zs[^:]\+\ze:')
+                      \ : getline(search('^- .*:$', 'bn'))[2:-2]
+  let uri  = get(get(g:plugs, name, {}), 'uri', '')
   if uri !~ 'github.com'
     return
   endif
-  execute printf('silent !open https://github.com/%s/commit/%s',
-          \ matchstr(uri, '[^:/]*/'.name), sha)
-  redraw!
+  let repo = matchstr(uri, '[^:/]*/'.name)
+  let url  = empty(sha) ? 'https://github.com/'.repo
+                      \ : printf('https://github.com/%s/commit/%s', repo, sha)
+  call netrw#NetrwBrowseX(url, 0)
 endfunction
 
-augroup PlugDiffGx
+augroup PlugGx
   autocmd!
-  autocmd FileType vim-plug nnoremap <silent> <buffer> gx :call <sid>plug_gx()<cr>
+  autocmd FileType vim-plug nnoremap <buffer> <silent> gx :call <sid>plug_gx()<cr>
 augroup END
 ```
 
-### Extra key bindings
+### Extra key bindings for PlugDiff
 
 (suggested by @sodapopcan)
 
