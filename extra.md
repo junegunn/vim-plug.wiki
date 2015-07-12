@@ -64,3 +64,7 @@ augroup PlugDiffExtra
   autocmd FileType vim-plug call s:setup_extra_keys()
 augroup END
 ```
+
+### Plugin completion using VimAwesome
+
+https://gist.github.com/junegunn/5dff641d68d20ba309ce
