@@ -12,7 +12,40 @@ Most of the features should work with Git 1.7 or above. However, installing plug
 
 ### Migrating from other plugin managers
 
-![vundle2plug](https://cloud.githubusercontent.com/assets/700826/7741771/210d42e4-ffbf-11e4-93ab-be29893fe8bd.png)
+<table>
+<thead>
+<tr>
+<th>
+Vundle.vim
+</th>
+<th>
+vim-plug
+</th>
+</tr>
+<tr>
+<td>
+<div class="highlight highlight-source-viml"><pre>
+<span class="pl-c1">filetype</span> off
+<span class="pl-c1">set</span> rtp+<span class="pl-k">=~</span><span class="pl-sr">/.vim/</span>bundle/Vundle<span class="pl-k">.</span>vim
+call <span class="pl-c1">vundle#begin</span>()
+Plugin <span class="pl-s">'VundleVim/Vundle.vim'</span>
+Plugin <span class="pl-s">'junegunn/seoul256.vim'</span>
+Plugin <span class="pl-s">'junegunn/goyo.vim'</span>
+Plugin <span class="pl-s">'junegunn/limelight.vim'</span>
+call <span class="pl-c1">vundle#end</span>()
+<span class="pl-c1">filetype</span> plugin indent on
+syntax enable</pre></div>
+</td>
+<td>
+<div class="highlight highlight-source-viml"><pre>
+call <span class="pl-c1">plug#begin</span>(<span class="pl-s">'~/.vim/plugged'</span>)
+Plug <span class="pl-s">'junegunn/seoul256.vim'</span>
+Plug <span class="pl-s">'junegunn/goyo.vim'</span>
+Plug <span class="pl-s">'junegunn/limelight.vim'</span>
+call <span class="pl-c1">plug#end</span>()</pre></div>
+</td>
+</tr>
+</table>
 
 vim-plug does not require any extra statement other than `plug#begin()` and
 `plug#end()`. You can remove `filetype off`, `filetype plugin indent on` and
