@@ -24,25 +24,27 @@ vim-plug
 </tr>
 <tr>
 <td>
-<div class="highlight highlight-source-viml"><pre>
-<span class="pl-c1">filetype</span> off
-<span class="pl-c1">set</span> rtp+<span class="pl-k">=~</span><span class="pl-sr">/.vim/</span>bundle/Vundle<span class="pl-k">.</span>vim
-call <span class="pl-c1">vundle#begin</span>()
-Plugin <span class="pl-s">'VundleVim/Vundle.vim'</span>
-Plugin <span class="pl-s">'junegunn/seoul256.vim'</span>
-Plugin <span class="pl-s">'junegunn/goyo.vim'</span>
-Plugin <span class="pl-s">'junegunn/limelight.vim'</span>
-call <span class="pl-c1">vundle#end</span>()
-<span class="pl-c1">filetype</span> plugin indent on
-syntax enable</pre></div>
+<pre>
+filetype off
+set rtp+=~/.vim/bundle/Vundle.vim
+call vundle#begin()
+Plugin 'VundleVim/Vundle.vim'
+Plugin 'junegunn/seoul256.vim'
+Plugin 'junegunn/goyo.vim'
+Plugin 'junegunn/limelight.vim'
+call vundle#end()
+filetype plugin indent on
+syntax enable
+</pre>
 </td>
 <td>
-<div class="highlight highlight-source-viml"><pre>
-call <span class="pl-c1">plug#begin</span>(<span class="pl-s">'~/.vim/plugged'</span>)
-Plug <span class="pl-s">'junegunn/seoul256.vim'</span>
-Plug <span class="pl-s">'junegunn/goyo.vim'</span>
-Plug <span class="pl-s">'junegunn/limelight.vim'</span>
-call <span class="pl-c1">plug#end</span>()</pre></div>
+<pre>
+call plug#begin('~/.vim/plugged')
+Plug 'junegunn/seoul256.vim'
+Plug 'junegunn/goyo.vim'
+Plug 'junegunn/limelight.vim'
+call plug#end()
+</pre>
 </td>
 </tr>
 </table>
