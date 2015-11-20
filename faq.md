@@ -177,20 +177,16 @@ Refer to the following links for the details:
 
 ### Freezing plugin version with commit hash
 
-vim-plug does not allow you to freeze the version of a plugin with its commit
-hash. This is by design. I don't believe a user of a plugin should be looking
-at its individual commits. Instead, one should be choosing the right version
-using release tags or versioned branches (e.g. 1.2.3, stable, devel, etc.)
-
 ```vim
-Plug 'junegunn/vim-easy-align', '2.9.2'
+" Branch
+Plug 'rdnetto/YCM-Generator', { 'branch': 'stable' }
+
+" Tag
+Plug 'junegunn/vim-easy-align', { 'tag': '2.9.2' }
+
+" Commit hash
+Plug 'junegunn/fzf.vim', { 'commit': '9a45d70' }
 ```
-
-If the repository doesn't come with such tags or branches, you should think of
-it as "unstable" or "in development", and always use its latest revision.
-
-If you really must choose a certain untagged revision, consider forking the
-repository.
 
 ### Does vim-plug generate help tags for my plugins?
 
