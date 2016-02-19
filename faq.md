@@ -111,7 +111,20 @@ Yes, it automatically generates help tags for all of your plugins whenever you r
 There is a separate `PlugUpgrade` command and there are valid reasons behind the decision.
 A detailed discussion can be found [here](https://github.com/junegunn/vim-plug/pull/240).
 
-If you really want to use `PlugUpdate` instead of `PlugUpgrade` you can set up vim-plug like follows:
+So if you want to make sure that you have the latest version of vim-plug after `PlugUpdate`,
+just run `PlugUpgrade` after `PlugUpdate`.
+
+```vim
+PlugUpdate | PlugUpgrade
+```
+
+You can save some keystrokes by defining a custom command like follows:
+
+```vim
+command! PU PlugUpdate | PlugUpgrade
+```
+
+If you really, really want to use `PlugUpdate` only, you can set up vim-plug like follows:
 
 ```sh
 # Manually clone vim-plug and symlink plug.vim to ~/.vim/autoload
