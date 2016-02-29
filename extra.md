@@ -24,7 +24,7 @@ function! s:plug_gx()
   let repo = matchstr(uri, '[^:/]*/'.name)
   let url  = empty(sha) ? 'https://github.com/'.repo
                       \ : printf('https://github.com/%s/commit/%s', repo, sha)
-  call netrw#NetrwBrowseX(url, 0)
+  call netrw#BrowseX(url, 0)
 endfunction
 
 augroup PlugGx
