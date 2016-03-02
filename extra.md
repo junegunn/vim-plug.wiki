@@ -14,7 +14,7 @@ Press `gx` to open the GitHub URL for a plugin or a commit with the default brow
 ```vim
 function! s:plug_gx()
   let line = getline('.')
-  let sha  = matchstr(line, '^  \zs\x\{7}\ze ')
+  let sha  = matchstr(line, '^  \X*\zs\x\{7}\ze ')
   let name = empty(sha) ? matchstr(line, '^[-x+] \zs[^:]\+\ze:')
                       \ : getline(search('^- .*:$', 'bn'))[2:-2]
   let uri  = get(get(g:plugs, name, {}), 'uri', '')
@@ -64,8 +64,8 @@ endfunction
 function! s:setup_extra_keys()
   nnoremap <silent> <buffer> J :call <sid>scroll_preview(1)<cr>
   nnoremap <silent> <buffer> K :call <sid>scroll_preview(0)<cr>
-  nnoremap <silent> <buffer> <c-n> :call search('^  \zs\x')<cr>
-  nnoremap <silent> <buffer> <c-p> :call search('^  \zs\x', 'b')<cr>
+  nnoremap <silent> <buffer> <c-n> :call search('^  \X*\zs\x')<cr>
+  nnoremap <silent> <buffer> <c-p> :call search('^  \X*\zs\x', 'b')<cr>
   nnoremap <silent> <buffer> <c-g> :call <sid>diff_in_gv()<cr>
   nmap <silent> <buffer> <c-j> <c-n>o
   nmap <silent> <buffer> <c-k> <c-p>o
