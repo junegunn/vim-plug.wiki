@@ -33,7 +33,7 @@ augroup PlugGx
 augroup END
 ```
 
-### Open help docs
+### `H` to open help docs
 
 ```vim
 function! s:plug_doc()
