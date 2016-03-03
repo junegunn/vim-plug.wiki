@@ -33,6 +33,24 @@ augroup PlugGx
 augroup END
 ```
 
+### Open help docs
+
+```vim
+function! s:plug_doc()
+  let name = matchstr(getline('.'), '^- \zs\S\+\ze:')
+  if has_key(g:plugs, name)
+    for doc in split(globpath(g:plugs[name].dir, 'doc/*.txt'), '\n')
+      execute 'tabe' doc
+    endfor
+  endif
+endfunction
+
+augroup PlugHelp
+  autocmd!
+  autocmd FileType vim-plug nnoremap <buffer> <silent> H :call <sid>plug_doc()<cr>
+augroup END
+```
+
 ### Extra key bindings for PlugDiff
 
 (suggested by @sodapopcan)
