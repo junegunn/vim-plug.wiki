@@ -58,7 +58,6 @@ augroup END
 - `J` / `K` to scroll the preview window
 - `CTRL-N` / `CTRL-P` to move between the commits
 - `CTRL-J` / `CTRL-K` to move between the commits and synchronize the preview window
-- `CTRL-G` to browse the diff using [gv.vim](https://github.com/junegunn/gv.vim)
 
 ```vim
 function! s:scroll_preview(down)
