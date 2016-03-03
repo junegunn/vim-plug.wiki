@@ -69,22 +69,11 @@ function! s:scroll_preview(down)
   endif
 endfunction
 
-" Browsing diff in gv.vim (https://github.com/junegunn/gv.vim)
-function! s:diff_in_gv()
-  let plug = matchstr(get(filter(getline(1, '.'), 'v:val =~ "^-"'), -1, ''), '- \zs\S\+\ze:')
-  if !empty(plug)
-    execute 'cd' g:plugs[plug].dir
-    GV HEAD@{1}..
-    cd -
-  endif
-endfunction
-
 function! s:setup_extra_keys()
   nnoremap <silent> <buffer> J :call <sid>scroll_preview(1)<cr>
   nnoremap <silent> <buffer> K :call <sid>scroll_preview(0)<cr>
   nnoremap <silent> <buffer> <c-n> :call search('^  \X*\zs\x')<cr>
   nnoremap <silent> <buffer> <c-p> :call search('^  \X*\zs\x', 'b')<cr>
-  nnoremap <silent> <buffer> <c-g> :call <sid>diff_in_gv()<cr>
   nmap <silent> <buffer> <c-j> <c-n>o
   nmap <silent> <buffer> <c-k> <c-p>o
 endfunction
