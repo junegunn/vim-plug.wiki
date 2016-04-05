@@ -1,15 +1,14 @@
 ## Installing Vim with Ruby support
 
-### OSX (Mavericks)
+### OS X
 
-Mavericks already ships with Ruby-enabled Vim. :smiley:
+The current version of OS X already ships with Ruby-enabled Vim. :smiley:
 
-If you wish to install a newer version (recommended), check out [RVM](http://rvm.io/) and [Homebrew](http://brew.sh/).
+If you wish to install a newer version (recommended), you can use [Homebrew](http://brew.sh/).
 
 ```sh
-# Assuming that you already installed RVM and Homebrew
-rvm install ruby
-rvm use ruby
+# If you use RVM, it's safer to build Vim with the system default Ruby
+rvm use system
 brew install vim
 ```
 
