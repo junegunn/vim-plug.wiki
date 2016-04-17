@@ -2,7 +2,7 @@
 
 ```vim
 autocmd VimEnter *
-  \| if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
+  \  if !empty(filter(copy(g:plugs), '!isdirectory(v:val.dir)'))
   \|   PlugInstall | q
   \| endif
 ```
