@@ -52,7 +52,6 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
 and update your .vimrc as needed.
 
 <table>
-<th>
 <tr>
 <th>
 With Vundle.vim
