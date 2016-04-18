@@ -7,6 +7,24 @@ autocmd VimEnter *
   \| endif
 ```
 
+### `H` to open help docs
+
+```vim
+function! s:plug_doc()
+  let name = matchstr(getline('.'), '^- \zs\S\+\ze:')
+  if has_key(g:plugs, name)
+    for doc in split(globpath(g:plugs[name].dir, 'doc/*.txt'), '\n')
+      execute 'tabe' doc
+    endfor
+  endif
+endfunction
+
+augroup PlugHelp
+  autocmd!
+  autocmd FileType vim-plug nnoremap <buffer> <silent> H :call <sid>plug_doc()<cr>
+augroup END
+```
+
 ### `gx` to open GitHub URLs on browser
 
 Press `gx` to open the GitHub URL for a plugin or a commit with the default browser.
@@ -30,24 +48,6 @@ endfunction
 augroup PlugGx
   autocmd!
   autocmd FileType vim-plug nnoremap <buffer> <silent> gx :call <sid>plug_gx()<cr>
-augroup END
-```
-
-### `H` to open help docs
-
-```vim
-function! s:plug_doc()
-  let name = matchstr(getline('.'), '^- \zs\S\+\ze:')
-  if has_key(g:plugs, name)
-    for doc in split(globpath(g:plugs[name].dir, 'doc/*.txt'), '\n')
-      execute 'tabe' doc
-    endfor
-  endif
-endfunction
-
-augroup PlugHelp
-  autocmd!
-  autocmd FileType vim-plug nnoremap <buffer> <silent> H :call <sid>plug_doc()<cr>
 augroup END
 ```
 
