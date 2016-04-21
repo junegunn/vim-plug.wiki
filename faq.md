@@ -107,7 +107,7 @@ A helper function can improve the readability.
 ```vim
 function! Cond(cond, ...)
   let opts = get(a:000, 0, {})
-  return a:cond ? opts : extend(opts, { 'on': [] })
+  return a:cond ? opts : extend(opts, { 'on': [], 'for': [] })
 endfunction
 
 " Looks better
