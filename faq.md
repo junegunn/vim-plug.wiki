@@ -235,7 +235,7 @@ working correctly with the following command:
 
 If Vim crashes even with this command, it is likely that Ruby interface is
 broken, and you have to rebuild Vim with a working version of Ruby.
-(`brew remove vim && brew install vim` or `./configure && make ...`)
+(`brew reinstall vim` or `./configure && make ...`)
 
 If you're on OS X, one possibility is that you had installed Vim with
 [Homebrew](http://brew.sh/) while using a Ruby installed with
