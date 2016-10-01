@@ -212,6 +212,10 @@ Plug 'tpope/vim-repeat'
 
 See [#168](https://github.com/junegunn/vim-plug/issues/168), [#161](https://github.com/junegunn/vim-plug/issues/161), [#133](https://github.com/junegunn/vim-plug/issues/133), [#109](https://github.com/junegunn/vim-plug/issues/109), [#56](https://github.com/junegunn/vim-plug/issues/56) for more details.
 
+### I'm getting `Cannot find color scheme '...'. Does vim-plug support color schemes?
+
+Yes, color schemes are not any different from other plugins. A common mistake is to put `:colorscheme NAME` before `call plug#end()`. Plugins are not activated before `plug#end()`, so make sure to load your color scheme after it.
+
 ## Troubleshooting
 
 ### Plugins are not installed/updated in parallel
