@@ -280,7 +280,8 @@ Workarounds are as follows:
 [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) is an exceptionally large plugin that can take a very long time to download and compile and it also takes a large amount of disk space. For this reason, one may want to download and update YouCompleteMe manually only when it is needed. Install it on any directory you prefer and pass the name of the directory to the `Plug` command.
 
 ```vim
-" Assuming that you have installed (or will install) YCM in ~/.vim/plugged/YouCompleteMe
+" Assuming that you have installed (or will install) YCM
+" in ~/.vim/plugged/YouCompleteMe
 Plug '~/.vim/plugged/YouCompleteMe'
 ```
 
