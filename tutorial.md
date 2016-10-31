@@ -25,8 +25,10 @@ and remove the plugins that are no longer used.
 Setting up
 ----------
 
-vim-plug is distributed as a single Vimscript file. All you have to do is to
-download the file in a directory so that Vim can load it.
+vim-plug is distributed as [a single Vimscript file][plug.vim].
+All you have to do is to download the file in a directory so that Vim can load it.
+
+[plug.vim]: https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 
 ```sh
 # Vim (~/.vim/autoload)
