@@ -12,6 +12,8 @@ if empty(glob('~/.vim/autoload/plug.vim'))
 endif
 ```
 
+Note that `--sync` flag is used to block the execution until the installer finishes.
+
 (If you're behind an HTTP proxy, you may need to add `--insecure` option to the curl command. In that case, you also need to set `$GIT_SSL_NO_VERIFY` to true.)
 
 ### Migrating from other plugin managers
