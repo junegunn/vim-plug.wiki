@@ -16,7 +16,7 @@ Simply install [neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim)
 
 ## Parallel installer
 
-#### Vim 8
+#### Vim 8 / Neovim
 
 vim-plug starts non-blocking, parallel installer on Vim 8. You can append `--sync` flag to `PlugInstall` or `PlugUpdate` command to make the installer block the control until completion.
 
