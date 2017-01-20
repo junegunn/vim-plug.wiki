@@ -174,7 +174,7 @@ If you really, really want to use `PlugUpdate` only, you can set up vim-plug lik
 ```sh
 # Manually clone vim-plug and symlink plug.vim to ~/.vim/autoload
 mkdir -p ~/.vim/{autoload,plugged}
-git clone https://github.com/junegunn/vim-plug.git ~/.vim/plugged/
+git clone https://github.com/junegunn/vim-plug.git ~/.vim/plugged/vim-plug
 ln -s ~/.vim/plugged/vim-plug/plug.vim ~/.vim/autoload
 ```
 
