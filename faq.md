@@ -78,6 +78,8 @@ call plug#begin('~/.vim/bundle')
 call plug#begin('~/vimfiles/bundle')
 ```
 
+Unlike Vundle, vim-plug does not implicitly prepend `vim-scripts/` to single-segment argument. So `Plugin 'taglist.vim'` in Vundle should be explicitly written as `Plug 'vim-scripts/taglist.vim'`. However, note that vim-scripts.org is no longer maintained.
+
 ### Conditional activation
 
 Use plain "if" statement to conditionally activate plugins:
