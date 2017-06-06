@@ -9,6 +9,7 @@
 | `plug#end()` | End block, update &rtp, and load plugins when not `vim_starting` |
 | `plug#helptags()` | Regenerate help tags for all plugins |
 | `plug#load(names...)` | Load the plugins immediately |
+| `plug#load(name_list)` | Load the plugins immediately |
 
 ### Global variables (read-only)
 
