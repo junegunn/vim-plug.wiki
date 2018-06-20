@@ -23,3 +23,9 @@
 | Event  | Pattern          | Description                              |
 | ------ | ---------------- | ---------------------------------------- |
 | `User` | Name of a plugin | Triggered when the plugin is lazy-loaded |
+
+### Mappings
+
+| Name | Description |
+| --- | --- |
+| `<plug>(plug-preview)` | Opens preview window for the commit on the current line (see [#769](https://github.com/junegunn/vim-plug/pull/769)) |
