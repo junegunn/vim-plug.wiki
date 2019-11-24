@@ -225,6 +225,8 @@ if has('win32unix')
   " Use mixed path on Cygwin so that Windows git works
   let g:plug_home = substitute(system('cygpath -m ' . g:plug_home), '\r*\n\+$', '', '')
 endif
+
+call plug#begin()
 ```
 
 Details at https://github.com/junegunn/vim-plug/issues/896
