@@ -33,8 +33,8 @@ endif
 
 call plug#begin()
 if exists('g:loaded_plug')
-  // Uncommment the following line to install documentation
-  // Plug 'junegunn/vim-plug'
+  " Uncommment the following line to install documentation
+  " Plug 'junegunn/vim-plug'
   call plug#end()
 endif
 
