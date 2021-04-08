@@ -47,10 +47,13 @@ With vim-plug, you declare the list of plugins you want to use in your
 Vim configuration file. It's `~/.vimrc` for ordinary Vim, and
 `~/.config/nvim/init.vim` for Neovim. The list should start with
 `call plug#begin(PLUGIN_DIRECTORY)` and end with `call plug#end()`.
+`PLUGIN_DIRECTORY` is a placeholder for vim-plug's plugin directory.
+Please do not set it to a directory from `runtimepath` option.
+Do NOT set it to the `autoload/` directory where `plug.vim` is.
 
 ```vim
 " Plugins will be downloaded under the specified directory.
-call plug#begin('~/.vim/plugged')
+call plug#begin(has('nvim') ? stdpath('data') . '/plugged' : '~/.vim/plugged')
 
 " Declare the list of plugins.
 Plug 'tpope/vim-sensible'
