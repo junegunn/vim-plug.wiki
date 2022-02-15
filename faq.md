@@ -230,7 +230,7 @@ function! s:fix_plug_path(path)
   endif
   return a:path
 endfunction
-let g:plug_home = s:fix_plug_path($HOME . '/.vim/plugged)
+let g:plug_home = s:fix_plug_path($HOME . '/.vim/plugged')
 call plug#begin()
 call plug#('junegunn/fzf', { 'dir': s:fix_plug_path($HOME . '/.fzf'), 'do': './install --all' })
 ```
