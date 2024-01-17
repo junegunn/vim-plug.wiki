@@ -1,7 +1,7 @@
 Tutorial
 ========
 
-What is a Vim plugin and why would I need a plugin manger?
+What is a Vim plugin and why would I need a plugin manager?
 -----------------------------------------------------------
 
 A Vim plugin is a set of Vimscript files that are laid out in a certain
