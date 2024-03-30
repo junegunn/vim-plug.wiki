@@ -74,6 +74,30 @@ command! PlugHelp call fzf#run(fzf#wrap({
   \ 'sink':   function('s:plug_help_sink')}))
 ```
 
+A more sophisticated version with preview support:
+
+```vim
+function! s:plug_help_source()
+  let lines = []
+  let longest = keys(g:plugs)->map({_, v -> strlen(v)})->max()
+  for [name, plug] in items(g:plugs)
+    let matches = []
+    for pat in ['doc/*.txt', 'README.md']
+      let match = get(split(globpath(plug.dir, pat), "\n"), 0, '')
+      if len(match)
+        call add(lines, printf("%-"..longest.."s\t%s\t%s", name, fnamemodify(match, ':t'), match))
+      endif
+    endfor
+  endfor
+  return sort(lines)
+endfunction
+
+command! PlugHelp call fzf#run(fzf#wrap({
+  \ 'source': s:plug_help_source(),
+  \ 'sink':   { line -> execute('tabedit '..split(line)[-1]) },
+  \ 'options': ['--reverse', '--delimiter=\t', '--with-nth=1..2', '--preview', 'bat --style=numbers --color=always {-1}']}))
+```
+
 ### Extra key bindings for PlugDiff
 
 (suggested by @sodapopcan)
